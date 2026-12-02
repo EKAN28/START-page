@@ -284,6 +284,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .gift figcaption{margin-top:22px;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
 @media (max-width:1100px){.gift .wrap{grid-template-columns:1fr;gap:48px}}
 @media (max-width:760px){.gift .wrap{padding-top:72px;padding-bottom:72px}.gift .txt p{font-size:18px}.gift figure img{transform:rotate(-1.5deg)}}
+
+/* поток 01 — дата старта везде */
+header{position:sticky;top:0;z-index:50;background:var(--ink)}
+.hflow{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--yellow);color:var(--ink);padding:7px 12px;border-radius:999px;white-space:nowrap;margin-right:auto}
+.hflow .hf-short{display:none}
+.flow{display:inline-block;vertical-align:middle;margin-left:12px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--yellow);color:var(--ink);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.gift .flow{background:var(--ink);color:var(--yellow)}
+@media (max-width:1100px){header nav{display:none}}
+@media (max-width:760px){
+  .hflow{font-size:11px;padding:6px 10px}
+  .hflow .hf-long{display:none}.hflow .hf-short{display:inline}
+  .flow{display:table;margin:10px 0 0}
+  header .wrap{gap:10px}
+  header .logo{font-size:13px}
+  header .logo .red{display:none}
+}
 </style>
 </head>
 <body>
@@ -291,6 +307,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <header>
   <div class="wrap">
     <a class="logo" href="#top">KANAPLEV+LEIDIK <span class="red">/ SCHOOL</span></a>
+    <a class="hflow" href="#formats"><span class="hf-long">Поток 01 · старт 18 января</span><span class="hf-short">Старт 18.01</span></a>
     <nav aria-label="Разделы">
       <a href="#program">Программа</a><a href="#formats">Форматы</a><a href="#gift">Подарить</a><a href="#about">Кто ведёт</a><a href="#faq">Вопросы</a>
     </nav>
@@ -331,7 +348,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="method-grid">
     <div class="method-photo ph"><img src="web-method.jpg" alt="Мужчина с рыжей бородой по шею в зелёной ряске" loading="lazy"></div>
     <div class="method-text">
-      <div class="cap red">Метод</div>
+      <div class="cap red">Метод<span class="flow">Поток 01 · старт 18 января</span></div>
       <h2 class="disp">Slow<br>Think<br>Matter</h2>
       <p class="intro">Техника — инструмент, а не цель. Каждый урок начинается с фотографии, а не с формулы, и заканчивается практикой с вашей камерой.</p>
       <div class="steps">
@@ -345,7 +362,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="whom">
   <div class="wrap">
-    <div class="cap red">Для кого</div>
+    <div class="cap red">Для кого<span class="flow">Поток 01 · старт 18 января</span></div>
     <h2 class="disp">Для тех, кто<br>не вышел<br>из <span class="red">«Авто».</span></h2>
     <div class="whom-grid">
       <div><div class="cap list-h">Этот курс для вас, если</div>
@@ -360,7 +377,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="prog" id="program">
   <div class="wrap">
     <div class="prog-head">
-      <div><div class="cap red">Программа · 6 блоков · 27 уроков</div><h2 class="disp">Программа</h2></div>
+      <div><div class="cap red">Программа · 6 блоков · 27 уроков<span class="flow">Поток 01 · старт 18 января</span></div><h2 class="disp">Программа</h2></div>
       <p>Не камера решает за вас, а вы — за камеру. Шесть блоков, чтобы замедлиться, подумать и сделать инструмент продолжением своего взгляда.</p>
     </div>
     <div class="cards">
@@ -408,7 +425,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="rhythm">
   <div class="wrap">
-    <div class="cap red">Ритм недели · 3–4 часа</div>
+    <div class="cap red">Ритм недели · 3–4 часа<span class="flow">Поток 01 · старт 18 января</span></div>
     <h2 class="disp">Неделя<br>на курсе</h2>
     <div class="days">
       <div class="day"><div class="cap mono red">Понедельник</div><h3>Новые уроки</h3><p>Открываются видео блока, задание закреплено в Telegram.</p></div>
@@ -421,7 +438,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="formats" id="formats">
   <div class="wrap">
-    <div class="cap red">Форматы участия</div>
+    <div class="cap red">Форматы участия<span class="flow">Поток 01 · старт 18 января</span></div>
     <h2 class="disp">Выберите<br>формат</h2>
     <div class="fgrid">
       <article class="fcard group">
@@ -455,7 +472,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="gift" id="gift">
   <div class="wrap">
     <div class="txt">
-      <div class="cap red">Подарочный сертификат</div>
+      <div class="cap red">Подарочный сертификат<span class="flow">Поток 01 · старт 18 января</span></div>
       <h2 class="disp">Подарить<br>START</h2>
       <p>Курс можно подарить: тому, кто давно присматривается к камере, или тому, кто снимает только на телефон и хочет понимать, что делает. Вы оплачиваете в боте, а мы присылаем именной сертификат с QR-кодом. Его можно распечатать или просто переслать.</p>
       <ul>
@@ -479,7 +496,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="about-photo ph"><img src="web-about.jpg" alt="KANAPLEV+LEIDIK" loading="lazy"></div>
     <div class="about-text">
       <div>
-        <div class="cap red">Кто ведёт</div>
+        <div class="cap red">Кто ведёт<span class="flow">Поток 01 · старт 18 января</span></div>
         <h2 class="disp">KANAPLEV<br>+LEIDIK</h2>
         <p>Мы — дуэт фотографов KANAPLEV+LEIDIK. Нашей школой была практика: портреты Диего Марадоны и Дольфа Лундгрена, многолетняя работа с Максом Коржом над портретами для афиш, телепроект «Без ретуши», съёмки для брендов, авторские и социальные проекты.</p>
         <p>Под каждую задачу мы искали свой способ сделать картинку — разный свет, разную технику, разные подходы. Этим опытом мы и делимся в START: честно, на живых примерах и без лишней теории.</p>
@@ -492,7 +509,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="works">
   <div class="wrap">
     <div class="works-head">
-      <div><div class="cap red">Из архива</div><h2 class="disp">Каждый кадр —<br>решение</h2></div>
+      <div><div class="cap red">Из архива<span class="flow">Поток 01 · старт 18 января</span></div><h2 class="disp">Каждый кадр —<br>решение</h2></div>
       <p>Десять кадров из разных лет и жанров. Разные люди, разный свет, разные задачи — и один подход: сначала понять, что хотим сказать, и только потом снимать.</p>
     </div>
     <div class="mosaic">
@@ -512,7 +529,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="faq" id="faq">
   <div class="wrap">
-    <div><div class="cap red">Вопросы</div><h2 class="disp">Коротко<br>о главном</h2></div>
+    <div><div class="cap red">Вопросы<span class="flow">Поток 01 · старт 18 января</span></div><h2 class="disp">Коротко<br>о главном</h2></div>
     <div>
       <div class="q"><h3>Мне нужна дорогая камера?</h3><p>Нет. Нужна камера, на которой можно вручную менять выдержку, диафрагму и ISO. Старая недорогая зеркалка или беззеркалка подойдёт.</p></div>
       <div class="q"><h3>Можно проходить курс на плёнке?</h3><p>Да. Мы отдельно говорим о плёнке, проявке и сканировании. Плёночные работы можно сдавать с задержкой на проявку.</p></div>
@@ -526,7 +543,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="cta" id="apply">
   <div class="wrap">
-    <div class="cap">Запись на поток 01</div>
+    <div class="cap">Запись на поток 01 · старт 18 января</div>
     <h2 class="disp">Записаться</h2>
     <div class="cta-grid">
       <div>
